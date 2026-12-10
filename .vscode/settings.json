@@ -20,7 +20,8 @@
   "files.trimFinalNewlines": true,
   "files.trimTrailingWhitespace": true,
 
-  "github.copilot.enable": {
-    "*": false
-  }
+  "github.copilot.enable": { "*": false },
+
+  "rust-analyzer.check.command": "clippy",
+  "rust-analyzer.rustfmt.extraArgs": ["+nightly"]
 }
