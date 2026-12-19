@@ -4,6 +4,9 @@ version = "1.0.0"
 edition = "2024"
 license = "ISC"
 
+[dependencies]
+regex = "1.13.2"
+
 [lints.clippy]
 pedantic = "warn"
 must_use_candidate = { level = "allow", priority = 1 }

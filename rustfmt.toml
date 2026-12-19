@@ -6,4 +6,5 @@ match_block_trailing_comma = true
 max_width = 120
 newline_style = "Unix"
 overflow_delimited_expr = true
+short_array_element_width_threshold = 0
 use_field_init_shorthand = true

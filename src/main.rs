@@ -1,6 +1,7 @@
+use advent_of_code_2026::DustyShed;
 use std::fs;
 
-type Puzzle = advent_of_code_2026::DustyShed;
+type Puzzle = DustyShed;
 
 fn main() {
     let path = format!("puzzles/day_{:02}/input.txt", Puzzle::day());
